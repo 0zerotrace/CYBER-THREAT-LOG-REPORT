@@ -1,5 +1,5 @@
 
-===== CYBER THREAT LOG REPORT =====
+CYBER THREAT LOG REPORT 
 Name: Hanilene F.Bolos
 Handle: Zerotrace
 Start Time: 2026-12-01 11:57:18.878575

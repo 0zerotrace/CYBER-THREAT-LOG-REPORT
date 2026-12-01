@@ -1,0 +1,51 @@
+
+===== CYBER THREAT LOG REPORT =====
+Name: Hanilene F.Bolos
+Handle: Zerotrace
+Start Time: 2026-12-01 11:57:18.878575
+End Time: 2026-12-01 12:03:03.808532
+Duration (minutes): 5.75
+Score: 0/10
+Rating: BEGINNER
+---- Threat Logs ----
+Threat: SMTP Phishing Campaign
+NOTICE: Suspicious traffic pattern detected targeting port 
+WARNING: Multiple authentication failures for service
+-------------------
+Threat: HTTPS Web Exploit
+ALERT: Failed login attempt detected from 192.168.1.168 on port
+ALERT: Possible brute force attempt detected
+-------------------
+Threat: MySQL Data Theft
+NOTICE: Suspicious traffic pattern detected targeting port 
+WARNING: Multiple authentication failures for service
+-------------------
+Threat: FTP Credential Sniffing
+ALERT: Possible brute force attempt detected
+CRITICAL: Ransomware activity suspected via
+-------------------
+Threat: HTTP Web Exploit
+WARNING: Multiple authentication failures for service
+CRITICAL: Ransomware activity suspected via
+-------------------
+Threat: RDP Brute Force Attack
+ALERT: Possible brute force attempt detected
+ALERT: Failed login attempt detected from 192.168.1.84 on port
+-------------------
+Threat: Proxy Web Exploit
+WARNING: Multiple authentication failures for service
+ALERT: Possible brute force attempt detected
+-------------------
+Threat: DNS Amplification DDoS
+ALERT: Failed login attempt detected from 192.168.1.34 on port
+ALERT: Failed login attempt detected from 192.168.1.72 on port
+-------------------
+Threat: Telnet Credential Theft
+NOTICE: Suspicious traffic pattern detected targeting port 
+CRITICAL: Ransomware activity suspected via
+-------------------
+Threat: POP3 Credential Sniffing
+NOTICE: Suspicious traffic pattern detected targeting port 
+CRITICAL: Ransomware activity suspected via
+-------------------
+===================================
